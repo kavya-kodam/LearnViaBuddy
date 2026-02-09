@@ -29,11 +29,11 @@ npm run dev
 ---
 
 ## Usage
--Register or log in.
--upload notes
--Ask questions or request explanations.
--Practice quizzes and revise topics.
--use regularly for exam preparation.
+- Register or log in.
+- upload notes
+- Ask questions or request explanations.
+- Practice quizzes and revise topics.
+- use regularly for exam preparation.
 
 ---
 ## screenshot
@@ -46,11 +46,11 @@ npm run dev
 ---
 
 ## Contributing
--Pull requests are welcome.
+- Pull requests are welcome.
 
 ---
 
 ## License
--MIT
+- MIT
 
 
