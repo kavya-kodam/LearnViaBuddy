@@ -36,6 +36,11 @@ npm run dev
 - use regularly for exam preparation.
 
 ---
+## 🔗 Live Demo
+[Click here to use LearnViaBuddy](https://learnviabuddy.lovable.app)
+
+---
+
 ## screenshot
 <img width="1360" height="630" alt="image" src="https://github.com/user-attachments/assets/3f82ad73-a825-4b60-9558-9fc9f3e3dd5d" />
 <img width="1361" height="630" alt="image" src="https://github.com/user-attachments/assets/15a15323-9578-46c9-94d1-6313c696134a" />
